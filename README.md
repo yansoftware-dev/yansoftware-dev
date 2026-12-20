@@ -2,7 +2,7 @@
 
 ### Hi, my name is Yan and I am a software developer with many other hobbies than coding... ᓚᘏᗢ
 - I am interested in ```architecture``` such as ```BRUTALISTM``` & ```FUNCTIONALISM``` 💖
-- My most favourite hobby is programming in ```C++```.
+- My most favourite hobby is programming in ```C++``` & ```Rust```.
 - I love messing with operating systems such as ```Linux```🐧 (```Arch, Void, Pond, Alpine, Tails```) & ```FreeBSD```😈
 - Learning speaking languages is also one of my hobbies. I'm preparing for the ```JLPT N4``` certificate.
 - Fluent in ```Czech``` & ```English```.
